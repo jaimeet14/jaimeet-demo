@@ -1,4 +1,4 @@
 # jaimeet-demo
 my first git repository.
 <br>
-author- jaimeet
+author- jaimeet parikh
